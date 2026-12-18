@@ -10,6 +10,7 @@ function randomImage(element) {
       "logo-version-5",
       "logo-version-6",
       "logo-version-7",
+      "logo-version-8",
     ],
   ];
 
